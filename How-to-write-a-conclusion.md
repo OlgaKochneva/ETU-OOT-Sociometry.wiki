@@ -4,3 +4,5 @@
 2. Написать выводы по социограмме
 3. Нажать 'Save'
 4. Закрыть окно
+
+![image](https://user-images.githubusercontent.com/29632223/83024739-71bbcd00-a037-11ea-909f-cf2b26c53078.png)
