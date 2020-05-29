@@ -26,5 +26,14 @@
 ![image](https://user-images.githubusercontent.com/29632223/83024288-d75b8980-a036-11ea-84d0-e29833aba3ad.png)
 
 
-### Удаление участника
-_in progress_
+## Удаление участника
+1. Нажать 'Update participants'
+2. Выбрать участника из выпадающего списка 'Choose paricipant'
+3. Нажать 'Delete paricipant'
+
+> После нажатия кнопки выбранный участник удален из списка, на социограмме фигура с id удаленного участника не отображается
+
+>**До**
+![image](https://user-images.githubusercontent.com/29632223/83290071-b89ff300-a1ee-11ea-9764-6556d8870f5d.png)
+**После**
+![image](https://user-images.githubusercontent.com/29632223/83290232-0288d900-a1ef-11ea-8e21-4e2e1b022b6a.png)
